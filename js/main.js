@@ -130,6 +130,7 @@ const translations = {
       lead: "Articles on mental health, motherhood and personal growth.",
       filters: "Categories",
       f_all: "All",
+      f_support: "Psychological Support",
       f_motherhood: "Motherhood",
       f_anxiety: "Anxiety",
       f_selfcomp: "Self-Compassion",
