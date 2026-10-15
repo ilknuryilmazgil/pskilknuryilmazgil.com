@@ -19,297 +19,188 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Blog | Psikoloji Köşem - İlknur Yılmazgil" />
   <meta name="twitter:description" content="Ruh sağlığı, annelik, kaygı ve kişisel gelişim üzerine yazılar." />
+  <meta name="theme-color" content="#F5EDE5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Send+Flowers&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <style>
-    .blog-filters {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 40px;
-      justify-content: center;
-    }
-    .filter-btn {
-      padding: 8px 20px;
-      border-radius: 50px;
-      border: 1.5px solid var(--cream-dark);
-      background: var(--white);
-      color: var(--text-light);
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-    .filter-btn:hover, .filter-btn.active {
-      background: var(--rose-dark);
-      border-color: var(--rose-dark);
-      color: var(--white);
-    }
-    .blog-full-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
-    }
-    .blog-featured-card {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      background: var(--white);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: 0 4px 20px var(--shadow);
-      transition: var(--transition);
-    }
-    .blog-featured-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px var(--shadow-md); }
-    .blog-featured-img {
-      background: linear-gradient(135deg, var(--rose-light), var(--cream-dark));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 7rem;
-      min-height: 300px;
-    }
-    .blog-featured-body {
-      padding: 40px 36px;
-      display: flex; flex-direction: column; justify-content: center;
-    }
-    .featured-label {
-      display: inline-block;
-      background: var(--rose-dark);
-      color: var(--white);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 4px 14px;
-      border-radius: 50px;
-      margin-bottom: 16px;
-    }
-    .blog-featured-body h2 { font-size: 1.7rem; margin-bottom: 14px; }
-    .blog-featured-body p { color: var(--text-light); line-height: 1.7; margin-bottom: 24px; }
-    .newsletter-section { background: linear-gradient(135deg, var(--rose-light), var(--cream)); }
-    .newsletter-inner { text-align: center; max-width: 560px; margin: 0 auto; }
-    .newsletter-inner h2 { margin-bottom: 12px; }
-    .newsletter-inner p { color: var(--text-light); margin-bottom: 28px; }
-    .newsletter-form { display: flex; gap: 12px; max-width: 420px; margin: 0 auto; }
-    .newsletter-form input {
-      flex: 1;
-      padding: 14px 20px;
-      border: 1.5px solid var(--rose-light);
-      border-radius: 50px;
-      font-family: var(--font-body);
-      font-size: 0.95rem;
-      outline: none;
-      background: var(--white);
-    }
-    .newsletter-form input:focus { border-color: var(--rose-dark); }
-    @media (max-width: 768px) {
-      .blog-full-grid { grid-template-columns: 1fr; }
-      .blog-featured-card { grid-template-columns: 1fr; }
-      .blog-featured-img { min-height: 200px; }
-      .newsletter-form { flex-direction: column; }
-    }
-  </style>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
 
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="container">
-      <div class="nav-inner">
-        <a href="index.html" class="nav-logo">
-          <span class="name">İlknur Yılmazgil</span>
-          <span class="title" data-i18n="hero.tag">Psikolog • Adana</span>
-        </a>
-        <div class="nav-links">
-          <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
-          <a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a>
-          <a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a>
-          <a href="blog.html" data-i18n="nav.blog">Blog</a>
-          <a href="iletisim.html" data-i18n="nav.contact">İletişim</a>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+        <span class="brand-name">İlknur Yılmazgil</span>
+        <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Ana menü">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="blog.html" aria-current="page" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
+          <li class="nav-cta"><a href="randevu.html" class="btn btn-primary has-arrow" data-i18n="nav.cta">Randevu Talep Et</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr" class="active" aria-pressed="true">TR</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <div class="nav-right">
-          <div class="lang-toggle">
-            <button data-lang="tr" class="active">TR</button>
-            <button data-lang="en">EN</button>
-          </div>
-          <a href="randevu.html" class="btn btn-primary" style="padding: 10px 22px; font-size: 0.85rem;" data-i18n="nav.appointment">Randevu Al</a>
-          <button class="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
+        <a href="randevu.html" class="btn btn-primary btn-sm has-arrow" data-i18n="nav.cta">Randevu Talep Et</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç" data-i18n-aria="nav.menu"><span></span></button>
       </div>
     </div>
-  </nav>
+  </header>
+
+  <main id="main">
 
   <!-- PAGE HERO -->
-  <section class="page-hero">
-    <div class="container">
-      <span class="tag" data-i18n="blog_section.tag">Blog</span>
-      <h1 data-i18n="blog_section.h2">Psikoloji Köşem</h1>
-      <p data-i18n="blog_section.p">Ruh sağlığı, annelik ve kişisel gelişim üzerine yazılar.</p>
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container page-hero-inner">
+      <div class="reveal">
+        <p class="eyebrow is-rose" data-i18n="blog.eyebrow">Blog</p>
+        <h1 id="page-title" class="display" data-i18n="blog.title">Psikolojiye ve günlük yaşama dair yazılar</h1>
+        <p class="lead" data-i18n="blog.lead">Ruh sağlığı, annelik ve kişisel gelişim üzerine yazılar.</p>
+      </div>
     </div>
   </section>
 
-  <!-- BLOG -->
-  <section class="section" style="background: var(--white);">
+  <!-- POSTS -->
+  <section class="section" aria-label="Yazılar">
     <div class="container">
-      <!-- Filters -->
-      <div class="blog-filters fade-in">
-        <button class="filter-btn active">Tümü</button>
-        <button class="filter-btn">Annelik</button>
-        <button class="filter-btn">Kaygı</button>
-        <button class="filter-btn">Öz Şefkat</button>
-        <button class="filter-btn">İlişkiler</button>
-        <button class="filter-btn">Kişisel Gelişim</button>
+      <div class="filters reveal" role="group" aria-label="Kategoriler" data-i18n-aria="blog.filters">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="blog.f_all">Tümü</button>
+        <button type="button" class="filter-btn" data-filter="annelik" aria-pressed="false" data-i18n="blog.f_motherhood">Annelik</button>
+        <button type="button" class="filter-btn" data-filter="kaygi" aria-pressed="false" data-i18n="blog.f_anxiety">Kaygı</button>
+        <button type="button" class="filter-btn" data-filter="oz-sefkat" aria-pressed="false" data-i18n="blog.f_selfcomp">Öz Şefkat</button>
+        <button type="button" class="filter-btn" data-filter="iliskiler" aria-pressed="false" data-i18n="blog.f_relationships">İlişkiler</button>
+        <button type="button" class="filter-btn" data-filter="kisisel-gelisim" aria-pressed="false" data-i18n="blog.f_growth">Kişisel Gelişim</button>
       </div>
 
-      <div class="blog-full-grid">
-
-        <!-- Featured post -->
-        <a href="blog/dogum-sonrasi-depresyon.html" class="blog-featured-card fade-in" style="text-decoration:none;color:inherit;">
-          <div class="blog-featured-img" style="background: var(--rose-bg);">🌸</div>
-          <div class="blog-featured-body">
-            <span class="featured-label">Öne Çıkan</span>
-            <span style="display:inline-block;background:var(--rose-light);color:var(--rose-dark);font-size:0.72rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 12px;border-radius:4px;margin-bottom:12px;">Annelik</span>
-            <h2>Doğum Sonrası Depresyon: "Neden Mutlu Değilim?" Diye Sormayı Bırak</h2>
-            <p>Bebeğini kollarına aldığın an mutlulukla dolup taşman gerektiğini söylüyorlar. Peki ya hissettiğin sevinç değil de boşluk, korku, hatta bazen hiçlik ise? Sana bir şey söyleyeyim: bu senin hatan değil.</p>
-            <span class="btn btn-primary" style="align-self: flex-start;">Yazıyı Oku →</span>
+      <article class="post-featured reveal" data-category="annelik">
+        <div class="post-card-media">
+          <img src="images/blog-dogum-sonrasi.webp" width="1076" height="334" alt="Pembe çiçekler ve arkasında tarihi bir şehir manzarası" decoding="async" />
+        </div>
+        <div class="post-featured-body">
+          <div>
+            <div class="post-meta"><span class="badge" data-i18n="blog.featured">Öne Çıkan</span><span class="cat">Annelik</span><span>10 Mart 2025</span><span>7 dk okuma</span></div>
+            <h2><a href="blog/dogum-sonrasi-depresyon.html">Doğum Sonrası Depresyon: "Neden Mutlu Değilim?" Diye Sormayı Bırak</a></h2>
           </div>
-        </a>
+          <div>
+            <p>Bebeğini kollarına aldığın o an mutlulukla dolup taşman gerektiğini söylüyorlar. Peki ya hissettiğin sevinç değil de boşluk, korku, hatta bazen hiçlik ise? Sana bir şey söyleyeyim: bu, senin hatan değil.</p>
+            <span class="more has-arrow" aria-hidden="true" data-i18n="blog.read">Yazıyı oku</span>
+          </div>
+        </div>
+      </article>
 
-        <!-- Regular posts -->
-        <a href="blog/kaygiyla-bas-etme.html" class="blog-card fade-in" style="text-decoration:none;color:inherit;">
-          <div class="blog-card-img" style="background: var(--rose-bg);">🌿</div>
-          <div class="blog-card-body">
-            <span class="blog-card-tag">Kaygı</span>
-            <h3>Kaygı Bir Düşman Değil: Onu Anlamanın 5 Yolu</h3>
+      <div class="post-grid">
+        <article class="post-card reveal" data-category="kaygi">
+          <div class="post-card-media">
+            <img src="images/blog-kaygi.webp" width="1116" height="334" alt="Denize bakan, bitkilerle çevrili açık bir balkon kapısı" loading="lazy" decoding="async" />
+          </div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Kaygı</span><span>18 Şubat 2025</span></div>
+            <h3><a href="blog/kaygiyla-bas-etme.html">Kaygı Bir Düşman Değil: Onu Anlamanın 5 Yolu</a></h3>
             <p>Kaygının amacını, fiziksel belirtilerini ve kanıta dayalı 5 baş etme yöntemini birlikte keşfedelim.</p>
+            <span class="more has-arrow" aria-hidden="true" data-i18n="blog.read">Yazıyı oku</span>
           </div>
-          <div class="blog-card-footer">
-            <span class="blog-date">Şubat 2025</span>
-            <span class="read-more">Oku →</span>
+        </article>
+        <article class="post-card reveal" data-category="oz-sefkat">
+          <div class="post-card-media">
+            <img src="images/blog-oz-sefkat.webp" width="1100" height="334" alt="Açık bir defter, kalem ve bir fincan kahve" loading="lazy" decoding="async" />
           </div>
-        </a>
-
-        <a href="blog/oz-sefkat.html" class="blog-card fade-in" style="text-decoration:none;color:inherit;">
-          <div class="blog-card-img" style="background: var(--rose-bg);">💗</div>
-          <div class="blog-card-body">
-            <span class="blog-card-tag">Öz Şefkat</span>
-            <h3>Kendine İyi Bakmak Bencillik Değil: Öz Şefkatin Bilimi</h3>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Öz Şefkat</span><span>22 Ocak 2025</span></div>
+            <h3><a href="blog/oz-sefkat.html">Kendine İyi Bakmak Bencillik Değil: Öz Şefkatin Bilimi</a></h3>
             <p>Öz şefkat nedir, neden kadınlar kendine bu kadar sert davranır ve günlük hayatta nasıl uygulanır?</p>
+            <span class="more has-arrow" aria-hidden="true" data-i18n="blog.read">Yazıyı oku</span>
           </div>
-          <div class="blog-card-footer">
-            <span class="blog-date">Ocak 2025</span>
-            <span class="read-more">Oku →</span>
-          </div>
-        </a>
-
-        <div class="blog-card fade-in" style="opacity: 0.6; cursor: default;">
-          <div class="blog-card-img" style="background: var(--cream);">🌙</div>
-          <div class="blog-card-body">
-            <span class="blog-card-tag">Kişisel Gelişim</span>
+        </article>
+        <article class="post-card is-soon reveal" data-category="kisisel-gelisim">
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Kişisel Gelişim</span></div>
             <h3>Sınır Koymak: Hayır Diyebilmenin Gücü</h3>
             <p>Sınırların neden sevgisizlik değil, aksine en derin saygı biçimi olduğunu konuşalım.</p>
+            <span class="soon" data-i18n="blog.soon">Yakında</span>
           </div>
-          <div class="blog-card-footer">
-            <span class="blog-date">Yakında</span>
-            <span style="font-size:0.78rem;color:var(--text-muted);font-weight:600;">Çok Yakında</span>
-          </div>
-        </div>
-
-        <div class="blog-card fade-in" style="opacity: 0.6; cursor: default;">
-          <div class="blog-card-img" style="background: var(--cream);">✨</div>
-          <div class="blog-card-body">
-            <span class="blog-card-tag">İlişkiler</span>
+        </article>
+        <article class="post-card is-soon reveal" data-category="iliskiler">
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">İlişkiler</span></div>
             <h3>Sağlıklı Bir İlişkide Olması Gerekenler</h3>
             <p>Güven, iletişim ve saygı üzerine kurulu bir ilişkinin temel taşları nelerdir?</p>
+            <span class="soon" data-i18n="blog.soon">Yakında</span>
           </div>
-          <div class="blog-card-footer">
-            <span class="blog-date">Yakında</span>
-            <span style="font-size:0.78rem;color:var(--text-muted);font-weight:600;">Çok Yakında</span>
-          </div>
-        </div>
-
-        <div class="blog-card fade-in" style="opacity: 0.6; cursor: default;">
-          <div class="blog-card-img" style="background: var(--cream);">🌱</div>
-          <div class="blog-card-body">
-            <span class="blog-card-tag">Annelik</span>
+        </article>
+        <article class="post-card is-soon reveal" data-category="annelik">
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Annelik</span></div>
             <h3>Mükemmel Anne Olmak Zorunda Değilsin</h3>
             <p>"Yeterince iyi anne" kavramı ve neden mükemmeliyetçilik annelikte işe yaramaz.</p>
+            <span class="soon" data-i18n="blog.soon">Yakında</span>
           </div>
-          <div class="blog-card-footer">
-            <span class="blog-date">Yakında</span>
-            <span style="font-size:0.78rem;color:var(--text-muted);font-weight:600;">Çok Yakında</span>
-          </div>
-        </div>
-
+        </article>
       </div>
+      <p class="empty-note" id="filterEmpty" hidden data-i18n="blog.empty">Bu kategoride henüz yazı yok.</p>
     </div>
   </section>
 
   <!-- NEWSLETTER -->
-  <section class="newsletter-section section-sm">
-    <div class="container">
-      <div class="newsletter-inner fade-in">
-        <span style="font-size: 2rem;">📮</span>
-        <h2 style="margin-top: 12px;">Yeni Yazılardan Haberdar Ol</h2>
-        <p>Ruh sağlığı, annelik ve kişisel gelişim üzerine yeni yazıları kaçırma. Spam yok, sadece değerli içerik.</p>
-        <form class="newsletter-form" onsubmit="return false;">
-          <input type="email" placeholder="E-posta adresin" />
-          <button type="submit" class="btn btn-primary">Abone Ol</button>
-        </form>
+  <section class="section newsletter" aria-labelledby="newsletter-title">
+    <div class="container newsletter-inner reveal">
+      <div>
+        <h2 id="newsletter-title" data-i18n="blog.nl_title">Yeni Yazılardan Haberdar Ol</h2>
+        <p data-i18n="blog.nl_text">Ruh sağlığı, annelik ve kişisel gelişim üzerine yeni yazıları kaçırma. Spam yok, sadece değerli içerik.</p>
       </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label class="visually-hidden" for="nl-email">E-posta adresin</label>
+        <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="E-posta adresin" data-i18n-placeholder="blog.nl_placeholder" />
+        <button type="submit" class="btn btn-primary" data-i18n="blog.nl_btn">Abone Ol</button>
+      </form>
+      <p class="form-note" id="newsletterNote" role="status" hidden></p>
     </div>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <div class="name">İlknur Yılmazgil</div>
-          <div class="title" data-i18n="hero.tag">Psikolog • Adana</div>
-          <p data-i18n="footer.desc">Kadınların ruhsal sağlığı ve refahı için güvenli, destekleyici bir alan.</p>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.nav_title">Sayfalar</h4>
+        <a href="index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+          <span class="brand-name">İlknur Yılmazgil</span>
+          <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+        </a>
+        <nav class="footer-nav" aria-label="Alt menü" data-i18n-aria="footer.nav">
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
-            <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
-            <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
-            <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
-            <li><a href="randevu.html" data-i18n="nav.appointment">Randevu Al</a></li>
-            <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
           </ul>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contact_title">İletişim</h4>
-          <ul>
-            <li><a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a></li>
-            <li><a href="#">Adana, Türkiye</a></li>
-          </ul>
+        </nav>
+        <div class="footer-actions">
+          <a href="https://www.instagram.com/psikologilknuryilmazgil/" class="social" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01" stroke-width="2.2"/></svg></a>
+          <a href="https://www.linkedin.com/in/ilknuryilmazgil/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" stroke="none"/><path d="M8 10.6v6M8 7.6v.01M11.6 16.6v-6M11.6 13.2c0-1.6 1-2.7 2.4-2.7s2.2 1 2.2 2.6v3.5" stroke="#FAF6F2" stroke-width="1.7"/></svg></a>
+          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social" aria-label="E-posta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg></a>
+          <a href="#top" class="to-top" aria-label="Sayfanın başına dön" data-i18n-aria="footer.top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span data-i18n="footer.copy">© 2025 Psikolog İlknur Yılmazgil. Tüm hakları saklıdır.</span>
-        <div class="social-links">
-          <a href="#" class="social-link" aria-label="Instagram">📸</a>
-          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social-link" aria-label="Email">✉️</a>
-        </div>
+      <div class="footer-meta">
+        <span data-i18n="footer.copy">© 2026 Psikolog İlknur Yılmazgil · Adana, Türkiye</span>
+        <a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a>
       </div>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
-  <script>
-    // Filter buttons
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-      });
-    });
-  </script>
 </body>
 </html>

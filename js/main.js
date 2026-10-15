@@ -1,187 +1,86 @@
-/* ===== TRANSLATIONS ===== */
+/* ===== TRANSLATIONS =====
+   Turkish copy lives in the HTML. Elements marked with data-i18n (text),
+   data-i18n-html (markup), data-i18n-placeholder or data-i18n-aria are
+   switched to the English strings below when EN is selected. */
 const translations = {
-  tr: {
-    nav: {
-      home: "Ana Sayfa",
-      about: "Hakkımda",
-      services: "Hizmetler",
-      blog: "Blog",
-      appointment: "Randevu Al",
-      contact: "İletişim"
-    },
-    hero: {
-      tag: "Psikolog • Adana",
-      h1_1: "Yalnız Değilsin,",
-      h1_2: "Buradayım",
-      h1_span: "Seninle",
-      p: "Annelik, ilişkiler, kaygı ya da kaybolmuşluk hissi — hayatın hangi döneminde olursan ol, yargılamadan ve güvenle birlikte yürüyoruz.",
-      btn1: "Randevu Al",
-      btn2: "Daha Fazla",
-      stat1_num: "2+",
-      stat1_label: "Yıl Deneyim",
-      stat2_num: "200+",
-      stat2_label: "Desteklenen Danışan",
-      stat3_num: "Online",
-      stat3_label: "& Yüz Yüze",
-      badge_label: "Adana'dan",
-      badge_value: "Online da Mevcut",
-      quote_text: "Kendini tanımak, iyileşmenin ilk adımıdır. Bu yolda yalnız değilsin.",
-      qtag1: "Bireysel Terapi",
-      qtag2: "Annelik",
-      qtag3: "Kaygı",
-      qtag4: "Online Seans"
-    },
-    about: {
-      tag: "Hakkımda",
-      h2: "Seninle Gerçekten İlgileniyorum",
-      p1: "Psikolog İlknur Yılmazgil olarak, kadınların ruhsal sağlığına odaklanıyorum. Annelik yolculuğu, ilişki zorlukları, kaygı ve kişisel gelişim alanlarında yanınızdayım.",
-      p2: "Güvenli, yargısız ve sıcak bir ortamda çalışıyor; her danışanımı kendine özgü hikâyesiyle ele alıyorum.",
-      v1_title: "Güvenli Alan",
-      v1_desc: "Yargısız, gizli ortam",
-      v2_title: "Bireysel Yaklaşım",
-      v2_desc: "Sana özel çalışma",
-      v3_title: "Kanıta Dayalı",
-      v3_desc: "Bilimsel yöntemler",
-      v4_title: "Esneklik",
-      v4_desc: "Online & yüz yüze",
-      btn: "Daha Fazla Tanı Beni",
-      badge_num: "2+",
-      badge_text: "Yıl Deneyim"
-    },
-    services_section: {
-      tag: "Hizmetler",
-      h2: "Nasıl Yardımcı Olabilirim?",
-      p: "Bireysel ihtiyaçlarına göre şekillenen, kanıta dayalı terapi hizmetleri."
-    },
-    services: {
-      s1_title: "Bireysel Terapi",
-      s1_desc: "Kaygı, depresyon, özgüven sorunları ve kişisel gelişim için birebir görüşmeler.",
-      s2_title: "Annelik Desteği",
-      s2_desc: "Doğum sonrası süreç, bebek kaygısı ve anneliğin getirdiği kimlik dönüşümü için özel destek.",
-      s3_title: "İlişki Terapisi",
-      s3_desc: "Çiftler arası iletişim sorunları, bağlanma örüntüleri ve duygusal yakınlık üzerine çalışmalar.",
-      s4_title: "Online Seans",
-      s4_desc: "Bulunduğun yerden, evinin rahatlığında güvenli ve etkili terapi seansları.",
-      s5_title: "Grup Terapisi",
-      s5_desc: "Benzer deneyimleri paylaşan bireylerle şifa bulan, destekleyici grup çalışmaları.",
-      s6_title: "Atölye Çalışmaları",
-      s6_desc: "Öz şefkat, sınır koyma ve duygusal farkındalık üzerine rehberli atölyeler.",
-      link: "Detaylar →"
-    },
-    approach: {
-      tag: "Yaklaşımım",
-      h2: "Terapi Yolculuğun",
-      p: "Her adımda yanındayım.",
-      step1_title: "İlk Görüşme",
-      step1_desc: "Seni tanıyorum, ihtiyaçlarını dinliyorum, sorularını yanıtlıyorum.",
-      step2_title: "Plan",
-      step2_desc: "Senin için özel bir terapi planı oluşturuyoruz.",
-      step3_title: "Çalışma",
-      step3_desc: "Güvenli alanda birlikte keşfediyor ve dönüşüyor uz.",
-      step4_title: "Büyüme",
-      step4_desc: "Farkında ve güçlü hissederek hayatına devam ediyorsun."
-    },
-    blog_section: {
-      tag: "Blog",
-      h2: "Psikoloji Köşem",
-      p: "Ruh sağlığı, annelik ve kişisel gelişim üzerine yazılar.",
-      read_more: "Oku →",
-      all_btn: "Tüm Yazılar"
-    },
-    blog_posts: [
-      { tag: "Annelik", title: "Doğum Sonrası Dönemdeki Duyguların Normalliği", excerpt: "Bebeğini kollarına aldığında hissettiğin o karmaşık duygular hakkında konuşalım.", date: "Mart 2025" },
-      { tag: "Kaygı", title: "Kaygıyla Baş Etmenin 5 Etkili Yolu", excerpt: "Günlük hayatında kaygıyı azaltmak için pratik ve kanıta dayalı stratejiler.", date: "Şubat 2025" },
-      { tag: "Öz Şefkat", title: "Kendine İyi Bakmak Bencillik Değil", excerpt: "Neden öz bakım lüks değil, zorunluluktur? Bunu birlikte düşünelim.", date: "Ocak 2025" }
-    ],
-    cta: {
-      tag: "Adım At",
-      h2: "İlk Adımı Atmaya Hazır mısın?",
-      p: "Hiçbir şeyin mükemmel olmasını bekleme. Sadece buraya gel.",
-      btn1: "Randevu Al",
-      btn2: "Bana Yaz"
-    },
-    contact_section: {
-      tag: "İletişim",
-      h2: "Seninle Konuşmak İstiyorum",
-      p: "Bir sorun ya da sorum olduğunda ulaşmaktan çekinme.",
-      email_label: "E-posta",
-      city_label: "Şehir",
-      city_val: "Adana, Türkiye",
-      mode_label: "Seans Türü",
-      mode_val: "Online & Yüz Yüze",
-      form_name: "Adın",
-      form_email: "E-posta Adresin",
-      form_topic: "Konu",
-      form_topic_opt0: "Konu seçin",
-      form_topic_opt1: "Bireysel Terapi",
-      form_topic_opt2: "Annelik Desteği",
-      form_topic_opt3: "Online Seans",
-      form_topic_opt4: "Grup Terapisi",
-      form_topic_opt5: "Diğer",
-      form_message: "Mesajın",
-      form_btn: "Gönder"
-    },
-    footer: {
-      desc: "Kadınların ruhsal sağlığı ve refahı için güvenli, destekleyici bir alan.",
-      nav_title: "Sayfalar",
-      contact_title: "İletişim",
-      copy: "© 2025 Psikolog İlknur Yılmazgil. Tüm hakları saklıdır."
-    }
-  },
   en: {
+    brand: { role: "Psychologist" },
     nav: {
       home: "Home",
       about: "About",
       services: "Services",
       blog: "Blog",
-      appointment: "Book Session",
-      contact: "Contact"
+      faq: "FAQ",
+      contact: "Contact",
+      cta: "Request an Appointment",
+      menu: "Open menu"
     },
-    hero: {
-      tag: "Psychologist • Adana",
-      h1_1: "You Are Not Alone,",
-      h1_2: "I Am Here",
-      h1_span: "With You",
-      p: "Motherhood, relationships, anxiety, or feeling lost — whatever stage of life you're in, we walk forward together, without judgment.",
-      btn1: "Book a Session",
-      btn2: "Learn More",
-      stat1_num: "2+",
-      stat1_label: "Years Experience",
-      stat2_num: "200+",
-      stat2_label: "Clients Supported",
-      stat3_num: "Online",
-      stat3_label: "& In-Person",
-      badge_label: "Based in Adana",
-      badge_value: "Online Available",
-      quote_text: "Knowing yourself is the first step to healing. You are not alone on this journey.",
-      qtag1: "Individual Therapy",
-      qtag2: "Motherhood",
-      qtag3: "Anxiety",
-      qtag4: "Online Sessions"
+    footer: {
+      copy: "© 2026 Psychologist İlknur Yılmazgil · Adana, Türkiye",
+      top: "Back to top",
+      nav: "Footer menu"
+    },
+    cta: {
+      title: "Take a step<br>for yourself today.",
+      text: "A more balanced, more aware life that feels closer to you is possible."
+    },
+    process: {
+      eyebrow: "How does it work?",
+      title: "A simple, safe path that suits you.",
+      s1_title: "Request an Appointment",
+      s1_text: "Apply easily through the form.",
+      s2_title: "Initial Conversation",
+      s2_text: "We have a short talk to understand your needs.",
+      s3_title: "Your Own Process",
+      s3_text: "We create a science-based roadmap aligned with your goals."
+    },
+    home: {
+      hero: {
+        script: "Feeling better is possible.",
+        title: "I'm here<br>for a life closer<br>to yourself.",
+        lead: "Anxiety, stress, relationship struggles, self-esteem, life transitions and more: I'm here to walk alongside you. I offer a science-based, compassionate psychological support process tailored to you.",
+        services: "Explore My Services"
+      },
+      focus: {
+        f1: "Anxiety & Stress",
+        f2: "Emotion Regulation",
+        f3: "Relationships",
+        f4: "Self-Esteem",
+        f5: "Life Transitions",
+        f6: "Self-Discovery"
+      },
+      intro: {
+        script: "Hi, I'm İlknur.",
+        title: "I truly believe<br>in human stories.",
+        text: "Through my psychology training and clinical experience, I accompany people as they come to understand themselves better and remember their strengths in difficult times. Within a science-based, ethical and safe framework, I believe every person's journey is unique.",
+        btn: "More About Me"
+      },
+      values: {
+        v1: "Scientific, up-to-date approaches",
+        v2: "A safe, non-judgmental space",
+        v3: "A personal, holistic process",
+        v4: "Online and in-person sessions"
+      },
+      blog: {
+        title: "Writing on psychology and everyday life",
+        all: "All Articles",
+        more: "Read more"
+      }
     },
     about: {
-      tag: "About Me",
-      h2: "I Genuinely Care About You",
-      p1: "As Psychologist İlknur Yılmazgil, I focus on women's mental health. I'm with you through motherhood, relationship challenges, anxiety, and personal growth.",
+      lead: "As Psychologist İlknur Yılmazgil, I focus on women's mental health.",
+      p1: "As Psychologist İlknur Yılmazgil, I focus on women's mental health. I'm with you through motherhood, relationship challenges, anxiety and personal growth.",
       p2: "I work in a safe, non-judgmental and warm environment, treating each client as a unique individual with their own story.",
-      v1_title: "Safe Space",
-      v1_desc: "Non-judgmental, confidential",
-      v2_title: "Personalized",
-      v2_desc: "Tailored to you",
-      v3_title: "Evidence-Based",
-      v3_desc: "Scientific methods",
-      v4_title: "Flexible",
-      v4_desc: "Online & in-person",
-      btn: "Get to Know Me",
-      badge_num: "2+",
-      badge_text: "Years Experience"
-    },
-    services_section: {
-      tag: "Services",
-      h2: "How Can I Help?",
-      p: "Evidence-based therapy services shaped around your individual needs."
+      approaches: "Approaches I work with",
+      areas_eyebrow: "Areas of focus",
+      areas_title: "Where can I help?",
+      edu_eyebrow: "Education & experience",
+      edu_title: "My academic background"
     },
     services: {
+      script: "How can I walk alongside you?",
+      title: "How Can I Help?",
+      lead: "Evidence-based therapy services shaped around your individual needs.",
       s1_title: "Individual Therapy",
       s1_desc: "One-on-one sessions for anxiety, depression, self-esteem issues and personal growth.",
       s2_title: "Motherhood Support",
@@ -194,210 +93,303 @@ const translations = {
       s5_desc: "Supportive group sessions where you heal alongside others with similar experiences.",
       s6_title: "Workshops",
       s6_desc: "Guided workshops on self-compassion, boundary setting and emotional awareness.",
-      link: "Details →"
+      faq_title: "Have a question in mind?",
+      faq_text: "Session length, online therapy and confidentiality: I've gathered the most common questions in one place.",
+      faq_link: "Frequently Asked Questions"
     },
-    approach: {
-      tag: "My Approach",
-      h2: "Your Therapy Journey",
-      p: "I'm with you every step of the way.",
-      step1_title: "First Meeting",
-      step1_desc: "I get to know you, listen to your needs, answer your questions.",
-      step2_title: "Planning",
-      step2_desc: "We create a personalized therapy plan just for you.",
-      step3_title: "Working",
-      step3_desc: "We explore and transform together in a safe environment.",
-      step4_title: "Growth",
-      step4_desc: "You continue your life feeling aware and empowered."
+    faq: {
+      script: "The questions on your mind",
+      title: "Frequently Asked Questions",
+      lead: "Answers to what people often wonder before starting therapy. If you can't find your question here, feel free to write to me."
     },
-    blog_section: {
-      tag: "Blog",
-      h2: "My Psychology Corner",
-      p: "Articles on mental health, motherhood and personal development.",
-      read_more: "Read →",
-      all_btn: "All Articles"
+    booking: {
+      script: "I'm here for the first step.",
+      title: "Plan Your Session",
+      lead: "Choose a suitable time from the online calendar. The first conversation for your questions is completely free.",
+      i1_title: "Session Length",
+      i1_text: "Individual sessions last 50 minutes. The first introductory call is 30 minutes and free of charge.",
+      i2_title: "Online Session",
+      i2_text: "The meeting link for the secure video platform is sent by email.",
+      i3_title: "In Person",
+      i3_text: "The clinic address in Adana is shared after your appointment is confirmed.",
+      i4_title: "Cancellation Policy",
+      i4_text: "Please let me know at least 24 hours in advance to cancel a session.",
+      mail: "For your questions",
+      steps_eyebrow: "Before the first session",
+      steps_title: "What should you know before your first session?",
+      st1_title: "Book a Time",
+      st1_text: "Pick a suitable day and time from the calendar. A confirmation email will follow.",
+      st2_title: "No Preparation",
+      st2_text: "You don't need to prepare anything. Just being yourself is enough.",
+      st3_title: "First Meeting",
+      st3_text: "We get to know each other. You talk, I listen. A comfortable, safe setting."
     },
-    blog_posts: [
-      { tag: "Motherhood", title: "The Normalcy of Emotions in the Postpartum Period", excerpt: "Let's talk about those complex feelings you experience when you first hold your baby.", date: "March 2025" },
-      { tag: "Anxiety", title: "5 Effective Ways to Cope with Anxiety", excerpt: "Practical, evidence-based strategies to reduce anxiety in your everyday life.", date: "February 2025" },
-      { tag: "Self-Compassion", title: "Taking Care of Yourself Is Not Selfish", excerpt: "Why self-care is not a luxury but a necessity. Let's think about this together.", date: "January 2025" }
-    ],
-    cta: {
-      tag: "Take the Step",
-      h2: "Ready to Take the First Step?",
-      p: "Don't wait for everything to be perfect. Just come here.",
-      btn1: "Book a Session",
-      btn2: "Write to Me"
+    blog: {
+      eyebrow: "Blog",
+      title: "Writing on psychology and everyday life",
+      lead: "Articles on mental health, motherhood and personal growth.",
+      filters: "Categories",
+      f_all: "All",
+      f_motherhood: "Motherhood",
+      f_anxiety: "Anxiety",
+      f_selfcomp: "Self-Compassion",
+      f_relationships: "Relationships",
+      f_growth: "Personal Growth",
+      featured: "Featured",
+      read: "Read the article",
+      soon: "Coming soon",
+      empty: "There are no articles in this category yet.",
+      nl_title: "Hear about new articles",
+      nl_text: "Don't miss new writing on mental health, motherhood and personal growth. No spam, only meaningful content.",
+      nl_placeholder: "Your email address",
+      nl_btn: "Subscribe",
+      nl_sent: "Your email app is opening; sending the prepared message is all it takes."
     },
-    contact_section: {
-      tag: "Contact",
-      h2: "I'd Love to Talk with You",
-      p: "Don't hesitate to reach out whenever you have a question or need.",
+    post: {
+      back: "All articles",
+      related: "Related articles",
+      cta_title: "Would you like support with this?",
+      more: "Read more"
+    },
+    contact: {
+      script: "You can write to me.",
+      title: "I'd Love to Talk with You",
+      lead: "Don't hesitate to reach out whenever you have a concern or something you're wondering about.",
       email_label: "Email",
       city_label: "City",
-      city_val: "Adana, Turkey",
+      city_val: "Adana, Türkiye",
       mode_label: "Session Type",
       mode_val: "Online & In-Person",
+      hours_title: "Response Hours",
+      d1: "Monday – Friday",
+      d2: "Saturday",
+      d3: "Sunday",
+      closed: "Closed",
+      form_title: "Send a Message",
+      form_note: "I usually reply within 24 hours.",
       form_name: "Your Name",
+      form_name_ph: "Name and surname",
       form_email: "Your Email",
       form_topic: "Topic",
-      form_topic_opt0: "Select a topic",
+      form_topic_opt0: "Choose a topic",
       form_topic_opt1: "Individual Therapy",
       form_topic_opt2: "Motherhood Support",
       form_topic_opt3: "Online Session",
       form_topic_opt4: "Group Therapy",
       form_topic_opt5: "Other",
+      form_mode: "Session Preference",
+      mode_online: "Online",
+      mode_inperson: "In Person",
+      mode_any: "No preference",
       form_message: "Your Message",
-      form_btn: "Send"
-    },
-    footer: {
-      desc: "A safe, supportive space for women's mental health and wellbeing.",
-      nav_title: "Pages",
-      contact_title: "Contact",
-      copy: "© 2025 Psychologist İlknur Yılmazgil. All rights reserved."
+      form_message_ph: "You can briefly tell me about yourself and what brings you here...",
+      form_btn: "Send",
+      form_fine: "When you press Send, your email app opens with your message ready.",
+      mail_subject: "Message from the website",
+      form_sent: "Your email app is opening. Sending the prepared message is all it takes; I'll get back to you as soon as possible."
     }
   }
 };
 
+const EMAIL = "psk.ilknuryilmazgil@gmail.com";
+
 /* ===== LANGUAGE MANAGEMENT ===== */
-let currentLang = localStorage.getItem('lang') || 'tr';
+const I18N_ATTRS = {
+  i18n: (el, v) => { el.textContent = v; },
+  i18nHtml: (el, v) => { el.innerHTML = v; },
+  i18nPlaceholder: (el, v) => { el.placeholder = v; },
+  i18nAria: (el, v) => { el.setAttribute("aria-label", v); }
+};
+const originals = new Map();
+let currentLang = readLang();
+
+function readLang() {
+  try { return localStorage.getItem("lang") === "en" ? "en" : "tr"; } catch (e) { return "tr"; }
+}
+
+function lookup(dict, key) {
+  return key.split(".").reduce((node, k) => (node && node[k] !== undefined ? node[k] : undefined), dict);
+}
+
+function rememberOriginal(el, attr) {
+  if (!originals.has(el)) originals.set(el, {});
+  const store = originals.get(el);
+  if (attr in store) return;
+  if (attr === "i18n") store[attr] = el.textContent;
+  else if (attr === "i18nHtml") store[attr] = el.innerHTML;
+  else if (attr === "i18nPlaceholder") store[attr] = el.placeholder;
+  else store[attr] = el.getAttribute("aria-label") || "";
+}
+
+function applyTranslations(lang) {
+  Object.keys(I18N_ATTRS).forEach(attr => {
+    const selector = "[data-" + attr.replace(/[A-Z]/g, c => "-" + c.toLowerCase()) + "]";
+    document.querySelectorAll(selector).forEach(el => {
+      rememberOriginal(el, attr);
+      const value = lang === "tr" ? originals.get(el)[attr] : lookup(translations[lang], el.dataset[attr]);
+      if (value !== undefined) I18N_ATTRS[attr](el, value);
+    });
+  });
+}
 
 function setLang(lang) {
   currentLang = lang;
-  localStorage.setItem('lang', lang);
-  document.querySelectorAll('.lang-toggle button').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === lang);
+  try { localStorage.setItem("lang", lang); } catch (e) { /* private mode */ }
+  document.documentElement.lang = lang;
+  document.querySelectorAll(".lang-toggle button").forEach(btn => {
+    const active = btn.dataset.lang === lang;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", active);
   });
   applyTranslations(lang);
 }
 
-function applyTranslations(lang) {
-  const t = translations[lang];
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.dataset.i18n;
-    const keys = key.split('.');
-    let val = t;
-    for (const k of keys) {
-      if (val) val = val[k];
-    }
-    if (val !== undefined && val !== null) {
-      if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-        el.placeholder = val;
-      } else if (el.tagName === 'OPTION') {
-        el.textContent = val;
-      } else {
-        el.textContent = val;
-      }
+function t(key, fallback) {
+  return currentLang === "tr" ? fallback : (lookup(translations[currentLang], key) || fallback);
+}
+
+/* ===== HEADER ===== */
+function initHeader() {
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+  const update = () => header.classList.toggle("is-scrolled", window.scrollY > 4);
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+}
+
+/* ===== MOBILE MENU ===== */
+function initMenu() {
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.getElementById("site-nav");
+  if (!toggle || !nav) return;
+  const setOpen = open => {
+    toggle.setAttribute("aria-expanded", open);
+    nav.classList.toggle("is-open", open);
+  };
+  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  nav.addEventListener("click", e => { if (e.target.closest("a")) setOpen(false); });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      setOpen(false);
+      toggle.focus();
     }
   });
-  // Blog posts
-  if (t.blog_posts) {
-    document.querySelectorAll('[data-blog-post]').forEach((card, i) => {
-      const post = t.blog_posts[i];
-      if (!post) return;
-      const tagEl = card.querySelector('[data-blog-tag]');
-      const titleEl = card.querySelector('[data-blog-title]');
-      const excerptEl = card.querySelector('[data-blog-excerpt]');
-      const dateEl = card.querySelector('[data-blog-date]');
-      if (tagEl) tagEl.textContent = post.tag;
-      if (titleEl) titleEl.textContent = post.title;
-      if (excerptEl) excerptEl.textContent = post.excerpt;
-      if (dateEl) dateEl.textContent = post.date;
-    });
+  const desktop = window.matchMedia("(min-width: 1080px)");
+  const onChange = e => { if (e.matches) setOpen(false); };
+  if (desktop.addEventListener) desktop.addEventListener("change", onChange);
+  else desktop.addListener(onChange);
+}
+
+/* ===== SCROLL REVEAL ===== */
+function initReveal() {
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(el => el.classList.add("is-visible"));
+    return;
   }
-}
-
-/* ===== NAVBAR SCROLL ===== */
-function initNavbar() {
-  const navbar = document.querySelector('.navbar');
-  if (!navbar) return;
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 20);
-  });
-}
-
-/* ===== HAMBURGER MENU ===== */
-function initHamburger() {
-  const ham = document.querySelector('.hamburger');
-  const navLinks = document.querySelector('.nav-links');
-  if (!ham || !navLinks) return;
-  ham.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-    const isOpen = navLinks.classList.contains('open');
-    ham.querySelectorAll('span').forEach((s, i) => {
-      if (isOpen) {
-        if (i === 0) s.style.transform = 'rotate(45deg) translate(5px, 5px)';
-        if (i === 1) s.style.opacity = '0';
-        if (i === 2) s.style.transform = 'rotate(-45deg) translate(5px, -5px)';
-      } else {
-        s.style.transform = '';
-        s.style.opacity = '';
-      }
-    });
-  });
-  navLinks.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      ham.querySelectorAll('span').forEach(s => { s.style.transform = ''; s.style.opacity = ''; });
-    });
-  });
-}
-
-/* ===== SCROLL ANIMATIONS ===== */
-function initAnimations() {
-  const observer = new IntersectionObserver((entries) => {
+  const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
     });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  items.forEach(el => observer.observe(el));
 }
 
-/* ===== CONTACT FORM ===== */
+/* ===== MAIL HELPERS ===== */
+function openMail(subject, body) {
+  window.location.href = "mailto:" + EMAIL +
+    "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+}
+
+function showNote(note, text) {
+  if (!note) return;
+  note.textContent = text;
+  note.hidden = false;
+}
+
+/* ===== CONTACT FORM =====
+   No backend yet: the form composes an email in the visitor's mail app
+   instead of pretending the message was sent. */
 function initContactForm() {
-  const form = document.getElementById('contactForm');
+  const form = document.getElementById("contactForm");
   if (!form) return;
-  form.addEventListener('submit', (e) => {
+  const note = document.getElementById("formNote");
+  form.addEventListener("submit", e => {
     e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const originalText = btn.textContent;
-    btn.textContent = currentLang === 'tr' ? 'Gönderildi ✓' : 'Sent ✓';
-    btn.style.background = '#7CB87A';
-    setTimeout(() => {
-      btn.textContent = originalText;
-      btn.style.background = '';
-      form.reset();
-    }, 3000);
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const topicSelect = form.querySelector("select[name='topic']");
+    const topic = topicSelect && topicSelect.value ? topicSelect.options[topicSelect.selectedIndex].text : "";
+    const modeInput = form.querySelector("input[name='mode']:checked");
+    const mode = modeInput ? modeInput.nextElementSibling.textContent.trim() : "";
+    const lines = [
+      t("contact.form_name", "Ad Soyad") + ": " + data.get("name"),
+      t("contact.email_label", "E-posta") + ": " + data.get("email")
+    ];
+    if (topic) lines.push(t("contact.form_topic", "Konu") + ": " + topic);
+    if (mode) lines.push(t("contact.form_mode", "Seans Tercihi") + ": " + mode);
+    lines.push("", data.get("message") || "");
+    const subject = t("contact.mail_subject", "Web sitesinden mesaj") + (topic ? " – " + topic : "");
+    openMail(subject, lines.join("\n"));
+    showNote(note, t("contact.form_sent", "E-posta uygulaman açılıyor. Hazırlanan mesajı göndermen yeterli; en kısa sürede dönüş yapacağım."));
   });
 }
 
-/* ===== ACTIVE NAV LINK ===== */
-function setActiveNav() {
-  const page = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    const href = a.getAttribute('href');
-    if (href === page || (page === '' && href === 'index.html') || (page === 'index.html' && href === 'index.html')) {
-      a.classList.add('active');
-    } else {
-      a.classList.remove('active');
-    }
+/* ===== NEWSLETTER ===== */
+function initNewsletter() {
+  const form = document.getElementById("newsletterForm");
+  if (!form) return;
+  const note = document.getElementById("newsletterNote");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const email = new FormData(form).get("email");
+    openMail(
+      currentLang === "en" ? "Blog newsletter" : "Blog bülteni",
+      (currentLang === "en" ? "I'd like to hear about new articles: " : "Yeni yazılardan haberdar olmak istiyorum: ") + email
+    );
+    showNote(note, t("blog.nl_sent", "E-posta uygulaman açılıyor; hazırlanan mesajı göndermen yeterli."));
+  });
+}
+
+/* ===== BLOG FILTERS ===== */
+function initBlogFilters() {
+  const buttons = document.querySelectorAll(".filter-btn[data-filter]");
+  if (!buttons.length) return;
+  const items = document.querySelectorAll("[data-category]");
+  const empty = document.getElementById("filterEmpty");
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const filter = btn.dataset.filter;
+      let shown = 0;
+      buttons.forEach(b => {
+        b.classList.toggle("active", b === btn);
+        b.setAttribute("aria-pressed", b === btn);
+      });
+      items.forEach(item => {
+        const match = filter === "all" || item.dataset.category === filter;
+        item.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
   });
 }
 
 /* ===== INIT ===== */
-document.addEventListener('DOMContentLoaded', () => {
-  initNavbar();
-  initHamburger();
-  initAnimations();
+document.addEventListener("DOMContentLoaded", () => {
+  initHeader();
+  initMenu();
+  initReveal();
   initContactForm();
-  setActiveNav();
+  initNewsletter();
+  initBlogFilters();
 
-  // Lang toggle buttons
-  document.querySelectorAll('.lang-toggle button').forEach(btn => {
-    btn.addEventListener('click', () => setLang(btn.dataset.lang));
+  document.querySelectorAll(".lang-toggle button").forEach(btn => {
+    btn.addEventListener("click", () => setLang(btn.dataset.lang));
   });
-
-  // Apply saved language
   setLang(currentLang);
 });

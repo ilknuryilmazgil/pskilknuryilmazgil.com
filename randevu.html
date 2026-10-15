@@ -19,175 +19,148 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Adana Psikolog Randevusu | İlknur Yılmazgil" />
   <meta name="twitter:description" content="Online takvim üzerinden terapi randevusu alın. Adana yüz yüze veya online seans seçenekleri." />
+  <meta name="theme-color" content="#F5EDE5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Send+Flowers&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <style>
-    .appointment-info { background: var(--cream); }
-    .appointment-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; align-items: start; }
-    .info-cards { display: flex; flex-direction: column; gap: 16px; }
-    .info-card { background: var(--white); border-radius: var(--radius); padding: 24px; box-shadow: 0 2px 12px var(--shadow); }
-    .info-card-icon { font-size: 1.8rem; margin-bottom: 12px; }
-    .info-card h4 { margin-bottom: 6px; font-size: 1rem; }
-    .info-card p { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; }
-    .calendly-container { background: var(--white); border-radius: var(--radius); box-shadow: 0 4px 24px var(--shadow); overflow: hidden; min-height: 650px; display: flex; align-items: center; justify-content: center; }
-    .calendly-placeholder { text-align: center; padding: 60px 40px; }
-    .calendly-placeholder .big-icon { font-size: 5rem; margin-bottom: 24px; }
-    .calendly-placeholder h3 { margin-bottom: 12px; font-size: 1.6rem; }
-    .calendly-placeholder p { color: var(--text-light); max-width: 440px; margin: 0 auto 12px; line-height: 1.7; }
-    .calendly-placeholder .note { font-size: 0.82rem; color: var(--rose-dark); background: var(--rose-light); padding: 10px 20px; border-radius: 50px; display: inline-block; margin: 20px 0 28px; }
-    @media (max-width: 768px) { .appointment-grid { grid-template-columns: 1fr; } }
-  </style>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
 
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="container">
-      <div class="nav-inner">
-        <a href="index.html" class="nav-logo">
-          <span class="name">İlknur Yılmazgil</span>
-          <span class="title" data-i18n="hero.tag">Psikolog • Adana</span>
-        </a>
-        <div class="nav-links">
-          <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
-          <a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a>
-          <a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a>
-          <a href="blog.html" data-i18n="nav.blog">Blog</a>
-          <a href="iletisim.html" data-i18n="nav.contact">İletişim</a>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+        <span class="brand-name">İlknur Yılmazgil</span>
+        <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Ana menü">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
+          <li class="nav-cta"><a href="randevu.html" class="btn btn-primary has-arrow" data-i18n="nav.cta">Randevu Talep Et</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr" class="active" aria-pressed="true">TR</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <div class="nav-right">
-          <div class="lang-toggle">
-            <button data-lang="tr" class="active">TR</button>
-            <button data-lang="en">EN</button>
-          </div>
-          <a href="randevu.html" class="btn btn-primary" style="padding: 10px 22px; font-size: 0.85rem;" data-i18n="nav.appointment">Randevu Al</a>
-          <button class="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
+        <a href="randevu.html" class="btn btn-primary btn-sm has-arrow" data-i18n="nav.cta">Randevu Talep Et</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç" data-i18n-aria="nav.menu"><span></span></button>
       </div>
     </div>
-  </nav>
+  </header>
+
+  <main id="main">
 
   <!-- PAGE HERO -->
-  <section class="page-hero">
-    <div class="container">
-      <span class="tag" data-i18n="nav.appointment">Randevu Al</span>
-      <h1>Seansını Planla</h1>
-      <p>Online takvimden uygun bir saat seç. İlk görüşme soruların için tamamen ücretsizdir.</p>
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container page-hero-inner">
+      <div class="reveal">
+        <p class="script" data-i18n="booking.script">İlk adım için buradayım.</p>
+        <h1 id="page-title" class="display" data-i18n="booking.title">Seansını Planla</h1>
+        <p class="lead" data-i18n="booking.lead">Online takvimden uygun bir saat seç. İlk görüşme soruların için tamamen ücretsizdir.</p>
+      </div>
     </div>
   </section>
 
   <!-- APPOINTMENT -->
-  <section class="appointment-info section">
-    <div class="container">
-      <div class="appointment-grid">
-        <!-- Info sidebar -->
-        <div class="info-cards fade-in">
-          <div class="info-card">
-            <div class="info-card-icon">⏱️</div>
-            <h4>Seans Süresi</h4>
-            <p>Bireysel seanslar 50 dakikadır. İlk tanışma görüşmesi 30 dakikadır ve ücretsizdir.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-card-icon">💻</div>
-            <h4>Online Seans</h4>
-            <p>Güvenli video platformu üzerinden görüşme bağlantısı e-posta ile iletilir.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-card-icon">📍</div>
-            <h4>Yüz Yüze</h4>
-            <p>Adana'daki klinik adresi randevu onayından sonra paylaşılacaktır.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-card-icon">🔄</div>
-            <h4>İptal Politikası</h4>
-            <p>Seans iptalleri için en az 24 saat öncesinden bildirim beklenmektedir.</p>
-          </div>
-          <div style="margin-top: 8px; padding: 20px; background: var(--rose-light); border-radius: var(--radius); text-align: center;">
-            <p style="font-size: 0.88rem; color: var(--rose-dark); font-weight: 600;">Sorularınız için</p>
-            <a href="mailto:psk.ilknuryilmazgil@gmail.com" style="color: var(--text-dark); font-weight: 700; font-size: 0.85rem;">psk.ilknuryilmazgil@gmail.com</a>
+  <section class="section booking" aria-label="Randevu takvimi">
+    <div class="container booking-grid">
+      <aside class="reveal">
+        <div class="paper-wrap">
+          <div class="paper-card">
+            <ul class="info-list">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3 2"/></svg><div><h3 data-i18n="booking.i1_title">Seans Süresi</h3><p data-i18n="booking.i1_text">Bireysel seanslar 50 dakikadır. İlk tanışma görüşmesi 30 dakikadır ve ücretsizdir.</p></div></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 19h19"/></svg><div><h3 data-i18n="booking.i2_title">Online Seans</h3><p data-i18n="booking.i2_text">Güvenli video platformu üzerinden görüşme bağlantısı e-posta ile iletilir.</p></div></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><div><h3 data-i18n="booking.i3_title">Yüz Yüze</h3><p data-i18n="booking.i3_text">Adana'daki klinik adresi randevu onayından sonra paylaşılacaktır.</p></div></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.6 10.5a7.8 7.8 0 0 0-14.1-3.7L4.2 8.4"/><path d="M4.2 3.9v4.5h4.5"/><path d="M4.4 13.5a7.8 7.8 0 0 0 14.1 3.7l1.3-1.6"/><path d="M19.8 20.1v-4.5h-4.5"/></svg><div><h3 data-i18n="booking.i4_title">İptal Politikası</h3><p data-i18n="booking.i4_text">Seans iptalleri için en az 24 saat öncesinden bildirim beklenmektedir.</p></div></li>
+            </ul>
           </div>
         </div>
+        <p class="booking-mail"><span data-i18n="booking.mail">Sorularınız için</span> <a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a></p>
+      </aside>
 
-        <!-- Calendly widget -->
-        <div class="calendly-container fade-in" style="display:block; padding:0;">
-          <div class="calendly-inline-widget"
-               data-url="https://calendly.com/psk-ilknuryilmazgil/30min"
-               style="min-width:320px;height:650px;width:100%;">
-          </div>
-          <script type="text/javascript"
-                  src="https://assets.calendly.com/assets/external/widget.js"
-                  async></script>
+      <!-- Calendly widget -->
+      <div class="calendly-frame reveal">
+        <div class="calendly-inline-widget"
+             data-url="https://calendly.com/psk-ilknuryilmazgil/30min"
+             style="min-width:320px;height:700px;width:100%;">
         </div>
+        <script type="text/javascript"
+                src="https://assets.calendly.com/assets/external/widget.js"
+                async></script>
       </div>
     </div>
   </section>
 
   <!-- WHAT TO EXPECT -->
-  <section class="section" style="background: var(--white);">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="tag">Süreç</span>
-        <h2>İlk Seanstan Önce Ne Bilmeli?</h2>
-        <div class="divider"></div>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
-        <div class="service-card fade-in">
-          <div class="service-icon">1️⃣</div>
-          <h3>Randevu Al</h3>
-          <p>Takvimden uygun gün ve saati seç. Onay e-postası gelecektir.</p>
-        </div>
-        <div class="service-card fade-in">
-          <div class="service-icon">2️⃣</div>
-          <h3>Hazırlık Yok</h3>
-          <p>Hiçbir şeye hazırlıklı gelmen gerekmiyor. Sadece kendin ol yeterli.</p>
-        </div>
-        <div class="service-card fade-in">
-          <div class="service-icon">3️⃣</div>
-          <h3>İlk Görüşme</h3>
-          <p>Birbirimizi tanırız. Sen anlatırsın, ben dinlerim. Rahat ve güvenli bir ortam.</p>
-        </div>
-      </div>
+  <section class="process is-paper" aria-labelledby="expect-title">
+    <div class="container process-inner">
+      <header class="section-head is-center reveal">
+        <p class="eyebrow" data-i18n="booking.steps_eyebrow">Süreç</p>
+        <h2 id="expect-title" data-i18n="booking.steps_title">İlk Seanstan Önce Ne Bilmeli?</h2>
+      </header>
+      <ol class="steps reveal">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2.2"/><path d="M8 3v4M16 3v4M3.5 9.6h17"/><path d="M7.6 13.2h.01M10.5 13.2h.01M13.5 13.2h.01M16.4 13.2h.01M7.6 16.6h.01M10.5 16.6h.01M13.5 16.6h.01" stroke-width="2.1"/></svg>
+          <h3 data-i18n="booking.st1_title">Randevu Al</h3>
+          <p data-i18n="booking.st1_text">Takvimden uygun gün ve saati seç. Onay e-postası gelecektir.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19.8c-.5 0-7.6-4.4-7.6-10A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.6 2.7c0 5.6-7.1 10-7.6 10Z"/></svg>
+          <h3 data-i18n="booking.st2_title">Hazırlık Yok</h3>
+          <p data-i18n="booking.st2_text">Hiçbir şeye hazırlıklı gelmen gerekmiyor. Sadece kendin ol yeterli.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.6 9.4V6.9a2.4 2.4 0 0 0-2.4-2.4H5.4A2.4 2.4 0 0 0 3 6.9v4.9a2.4 2.4 0 0 0 2.4 2.4H6v2.7l3-2.7"/><path d="M10.4 11.9a2.4 2.4 0 0 1 2.4-2.4h5.8a2.4 2.4 0 0 1 2.4 2.4v3.9a2.4 2.4 0 0 1-2.4 2.4H18v2.5l-2.9-2.5h-2.3a2.4 2.4 0 0 1-2.4-2.4Z"/><path d="M13.7 13.9h.01M15.7 13.9h.01M17.7 13.9h.01M6.5 9.4h.01M8.6 9.4h.01" stroke-width="1.9"/></svg>
+          <h3 data-i18n="booking.st3_title">İlk Görüşme</h3>
+          <p data-i18n="booking.st3_text">Birbirimizi tanırız. Sen anlatırsın, ben dinlerim. Rahat ve güvenli bir ortam.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <div class="name">İlknur Yılmazgil</div>
-          <div class="title" data-i18n="hero.tag">Psikolog • Adana</div>
-          <p data-i18n="footer.desc">Kadınların ruhsal sağlığı ve refahı için güvenli, destekleyici bir alan.</p>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.nav_title">Sayfalar</h4>
+        <a href="index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+          <span class="brand-name">İlknur Yılmazgil</span>
+          <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+        </a>
+        <nav class="footer-nav" aria-label="Alt menü" data-i18n-aria="footer.nav">
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
-            <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
-            <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
-            <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
-            <li><a href="randevu.html" data-i18n="nav.appointment">Randevu Al</a></li>
-            <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="iletisim.html" data-i18n="nav.contact">İletişim</a></li>
           </ul>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contact_title">İletişim</h4>
-          <ul>
-            <li><a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a></li>
-            <li><a href="#">Adana, Türkiye</a></li>
-          </ul>
+        </nav>
+        <div class="footer-actions">
+          <a href="https://www.instagram.com/psikologilknuryilmazgil/" class="social" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01" stroke-width="2.2"/></svg></a>
+          <a href="https://www.linkedin.com/in/ilknuryilmazgil/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" stroke="none"/><path d="M8 10.6v6M8 7.6v.01M11.6 16.6v-6M11.6 13.2c0-1.6 1-2.7 2.4-2.7s2.2 1 2.2 2.6v3.5" stroke="#FAF6F2" stroke-width="1.7"/></svg></a>
+          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social" aria-label="E-posta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg></a>
+          <a href="#top" class="to-top" aria-label="Sayfanın başına dön" data-i18n-aria="footer.top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span data-i18n="footer.copy">© 2025 Psikolog İlknur Yılmazgil. Tüm hakları saklıdır.</span>
-        <div class="social-links">
-          <a href="#" class="social-link" aria-label="Instagram">📸</a>
-          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social-link" aria-label="Email">✉️</a>
-        </div>
+      <div class="footer-meta">
+        <span data-i18n="footer.copy">© 2026 Psikolog İlknur Yılmazgil · Adana, Türkiye</span>
+        <a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a>
       </div>
     </div>
   </footer>

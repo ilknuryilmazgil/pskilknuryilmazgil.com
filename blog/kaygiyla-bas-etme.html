@@ -40,83 +40,61 @@
     "inLanguage": "tr"
   }
   </script>
+  <meta name="theme-color" content="#F5EDE5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Send+Flowers&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
-  <style>
-    .article-hero { padding: 140px 0 60px; background: var(--cream); border-bottom: 1px solid var(--border); }
-    .article-meta { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
-    .article-meta .cat { background: var(--rose-light); color: var(--rose-dark); font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 4px 12px; border-radius: 4px; }
-    .article-meta .date, .article-meta .read-time { font-size: 0.82rem; color: var(--text-muted); }
-    .article-hero h1 { max-width: 720px; margin-bottom: 20px; }
-    .article-hero .excerpt { max-width: 620px; font-size: 1.1rem; color: var(--text-light); line-height: 1.8; }
-    .article-body { max-width: 720px; margin: 0 auto; padding: 60px 28px; }
-    .article-body h2 { font-size: 1.6rem; margin: 40px 0 16px; color: var(--text); }
-    .article-body h3 { font-size: 1.2rem; margin: 28px 0 12px; color: var(--text); }
-    .article-body p { margin-bottom: 18px; color: var(--text-light); line-height: 1.85; font-size: 1.02rem; }
-    .article-body ul, .article-body ol { margin: 0 0 20px 20px; }
-    .article-body li { margin-bottom: 10px; color: var(--text-light); line-height: 1.7; font-size: 1rem; }
-    .blockquote { background: var(--rose-bg); border-left: 3px solid var(--rose-dark); padding: 20px 24px; border-radius: 0 8px 8px 0; margin: 28px 0; font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--text); font-style: italic; line-height: 1.7; }
-    .article-cta { background: var(--rose-bg); border: 1px solid var(--rose-light); border-radius: 12px; padding: 36px; text-align: center; margin: 48px 0; }
-    .article-cta h3 { margin-bottom: 10px; }
-    .article-cta p { margin-bottom: 20px; max-width: 440px; margin-left: auto; margin-right: auto; }
-    .related-posts { background: var(--cream); padding: 56px 0; }
-    .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 720px; margin: 0 auto; padding: 0 28px; }
-    .related-card { background: var(--white); border-radius: var(--radius); padding: 24px; border: 1px solid var(--border); transition: var(--transition); }
-    .related-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px var(--shadow); }
-    .related-card .cat { background: var(--rose-light); color: var(--rose-dark); font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 10px; border-radius: 4px; display: inline-block; margin-bottom: 10px; }
-    .related-card h4 { font-size: 1.05rem; margin-bottom: 8px; line-height: 1.4; }
-    .related-card a { color: var(--rose-dark); font-size: 0.85rem; font-weight: 700; }
-    .method-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 28px; margin: 20px 0; }
-    .method-box .method-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--rose-dark); font-weight: 700; line-height: 1; margin-bottom: 6px; }
-    .method-box h3 { margin: 0 0 10px; font-size: 1.15rem; }
-    @media (max-width: 640px) { .related-grid { grid-template-columns: 1fr; } }
-  </style>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
 
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="container">
-      <div class="nav-inner">
-        <a href="../index.html" class="nav-logo">
-          <span class="name">İlknur Yılmazgil</span>
-          <span class="title">Psikolog • Adana</span>
-        </a>
-        <div class="nav-links">
-          <a href="../index.html">Ana Sayfa</a>
-          <a href="../hakkimda.html">Hakkımda</a>
-          <a href="../hizmetler.html">Hizmetler</a>
-          <a href="../blog.html" class="active">Blog</a>
-          <a href="../iletisim.html">İletişim</a>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+        <span class="brand-name">İlknur Yılmazgil</span>
+        <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Ana menü">
+        <ul class="nav-links">
+          <li><a href="../index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="../hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="../hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="../blog.html" aria-current="page" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="../sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="../iletisim.html" data-i18n="nav.contact">İletişim</a></li>
+          <li class="nav-cta"><a href="../randevu.html" class="btn btn-primary has-arrow" data-i18n="nav.cta">Randevu Talep Et</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr" class="active" aria-pressed="true">TR</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <div class="nav-right">
-          <div class="lang-toggle">
-            <button data-lang="tr" class="active">TR</button>
-            <button data-lang="en">EN</button>
-          </div>
-          <a href="../randevu.html" class="btn btn-primary" style="padding: 10px 22px; font-size: 0.85rem;">Randevu Al</a>
-          <button class="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
+        <a href="../randevu.html" class="btn btn-primary btn-sm has-arrow" data-i18n="nav.cta">Randevu Talep Et</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç" data-i18n-aria="nav.menu"><span></span></button>
       </div>
     </div>
-  </nav>
+  </header>
+
+  <main id="main">
 
   <!-- ARTICLE HERO -->
-  <section class="article-hero">
+  <header class="article-hero">
     <div class="container">
-      <div class="article-meta">
-        <span class="cat">Kaygı</span>
-        <span class="date">18 Şubat 2025</span>
-        <span class="read-time">6 dk okuma</span>
+      <div class="narrow">
+        <a class="back-link" href="../blog.html" data-i18n="post.back">Tüm yazılar</a>
+        <div class="post-meta"><span class="cat">Kaygı</span><span>18 Şubat 2025</span><span>6 dk okuma</span></div>
+        <h1>Kaygı Bir Düşman Değil: Onu Anlamanın 5 Yolu</h1>
+        <p class="excerpt">Kalbinin hızlandığı, zihninin durduramadığın bir döngüye girdiği o anlar... Kaygıyı susturmak yerine onu anlamak, onunla çok daha farklı bir ilişki kurmanı sağlar.</p>
       </div>
-      <h1>Kaygı Bir Düşman Değil: Onu Anlamanın 5 Yolu</h1>
-      <p class="excerpt">Kalbinin hızlandığı, zihninin durduramadığın bir döngüye girdiği o anlar... Kaygıyı susturmak yerine onu anlamak, onunla çok daha farklı bir ilişki kurmanı sağlar.</p>
+      <figure class="article-cover">
+        <img src="../images/blog-kaygi.webp" width="1116" height="334" alt="Denize bakan, bitkilerle çevrili açık bir balkon kapısı" fetchpriority="high" />
+      </figure>
     </div>
-  </section>
+  </header>
 
   <!-- ARTICLE BODY -->
   <article class="article-body">
@@ -164,36 +142,36 @@
     <div class="method-box">
       <div class="method-num">01</div>
       <h3>Nefes: Bedenin En Hızlı Freni</h3>
-      <p style="margin-bottom: 10px; color: var(--text-light);">Kaygı durumunda nefes hızlanır ve sığlaşır, bu da kaygıyı daha da artırır. Kasıtlı yavaş nefes alma bu döngüyü kırar. Araştırmalar, diyafram nefesinin parasempatik sinir sistemini, yani "dinlen ve sindir" tepkisini yöneten sistemi aktive ettiğini göstermektedir.</p>
-      <p style="color: var(--text-light);">Dene: 4 sayarak burundan nefes al, 4 sayarak tut, 8 sayarak ağızdan bırak. Bunu 4-5 kez tekrarla. Farkı hissedeceksin.</p>
+      <p>Kaygı durumunda nefes hızlanır ve sığlaşır, bu da kaygıyı daha da artırır. Kasıtlı yavaş nefes alma bu döngüyü kırar. Araştırmalar, diyafram nefesinin parasempatik sinir sistemini, yani "dinlen ve sindir" tepkisini yöneten sistemi aktive ettiğini göstermektedir.</p>
+      <p>Dene: 4 sayarak burundan nefes al, 4 sayarak tut, 8 sayarak ağızdan bırak. Bunu 4-5 kez tekrarla. Farkı hissedeceksin.</p>
     </div>
 
     <div class="method-box">
       <div class="method-num">02</div>
       <h3>Grounding: Şimdiki Ana Dönmek</h3>
-      <p style="margin-bottom: 10px; color: var(--text-light);">Kaygı çoğunlukla geleceğe dair belirsizliklerden beslenir. Grounding teknikleri dikkati şimdiye çekerek bu döngüyü keser.</p>
-      <p style="color: var(--text-light);">5-4-3-2-1 tekniği: Şu an etrafında gördüğün 5 şeyi, dokunduğun 4 şeyi, duyduğun 3 sesi, kokladığın 2 kokuyu ve tattığın 1 şeyi fark et. Bu egzersiz zihni buraya, şimdiye getirir.</p>
+      <p>Kaygı çoğunlukla geleceğe dair belirsizliklerden beslenir. Grounding teknikleri dikkati şimdiye çekerek bu döngüyü keser.</p>
+      <p>5-4-3-2-1 tekniği: Şu an etrafında gördüğün 5 şeyi, dokunduğun 4 şeyi, duyduğun 3 sesi, kokladığın 2 kokuyu ve tattığın 1 şeyi fark et. Bu egzersiz zihni buraya, şimdiye getirir.</p>
     </div>
 
     <div class="method-box">
       <div class="method-num">03</div>
       <h3>Düşünce Sorgulama: Gerçek mi, Hikaye mi?</h3>
-      <p style="margin-bottom: 10px; color: var(--text-light);">Bilişsel davranışçı terapiden gelen bu yöntem, kaygılı düşüncelerin gerçekliğini sorgulamayı öğretir. Kaygı genellikle en kötü senaryoyu gerçekmiş gibi sunar.</p>
-      <p style="color: var(--text-light);">Kendine sor: "Bu düşünce bir gerçek mi, yoksa bir tahmin mi?" "Gerçekten olacak mı, yoksa olabilir mi?" "Bu olsa bile başa çıkabilir miyim?" Bu sorular tek başına ferahlama yaratabilir.</p>
+      <p>Bilişsel davranışçı terapiden gelen bu yöntem, kaygılı düşüncelerin gerçekliğini sorgulamayı öğretir. Kaygı genellikle en kötü senaryoyu gerçekmiş gibi sunar.</p>
+      <p>Kendine sor: "Bu düşünce bir gerçek mi, yoksa bir tahmin mi?" "Gerçekten olacak mı, yoksa olabilir mi?" "Bu olsa bile başa çıkabilir miyim?" Bu sorular tek başına ferahlama yaratabilir.</p>
     </div>
 
     <div class="method-box">
       <div class="method-num">04</div>
       <h3>Hareket: Bedenin Kaygıyla Başa Çıkma Aracı</h3>
-      <p style="margin-bottom: 10px; color: var(--text-light);">Egzersiz, kaygı belirtilerini azalttığı gösterilmiş en güçlü müdahalelerden biridir. Hareket, stres hormonlarını düzenler, endorfin salgılar ve beyni bugüne odaklı kılar.</p>
-      <p style="color: var(--text-light);">Maraton koşmak zorunda değilsin. 20 dakikalık tempolu bir yürüyüş bile önemli bir etki yaratabilir. Bebek arabasıyla çıktığın o yürüyüş de sayılır.</p>
+      <p>Egzersiz, kaygı belirtilerini azalttığı gösterilmiş en güçlü müdahalelerden biridir. Hareket, stres hormonlarını düzenler, endorfin salgılar ve beyni bugüne odaklı kılar.</p>
+      <p>Maraton koşmak zorunda değilsin. 20 dakikalık tempolu bir yürüyüş bile önemli bir etki yaratabilir. Bebek arabasıyla çıktığın o yürüyüş de sayılır.</p>
     </div>
 
     <div class="method-box">
       <div class="method-num">05</div>
       <h3>Terapi: Yapılandırılmış Destek</h3>
-      <p style="margin-bottom: 10px; color: var(--text-light);">Yukarıdaki teknikler günlük kaygıyı yönetmede çok işe yarar. Ama kaygı derinse, uzun süreliyse ya da hayatını ciddi ölçüde etkiliyorsa bir terapistle çalışmak bu sürecin en kalıcı parçası olabilir.</p>
-      <p style="color: var(--text-light);">Bilişsel davranışçı terapi (BDT), kabul ve kararlılık terapisi (ACT) ve EMDR kaygı bozukluklarında etkili olduğu araştırma bulguları güçlü olan yaklaşımlardır.</p>
+      <p>Yukarıdaki teknikler günlük kaygıyı yönetmede çok işe yarar. Ama kaygı derinse, uzun süreliyse ya da hayatını ciddi ölçüde etkiliyorsa bir terapistle çalışmak bu sürecin en kalıcı parçası olabilir.</p>
+      <p>Bilişsel davranışçı terapi (BDT), kabul ve kararlılık terapisi (ACT) ve EMDR kaygı bozukluklarında etkili olduğu araştırma bulguları güçlü olan yaklaşımlardır.</p>
     </div>
 
     <h2>Annelikte Kaygı: Özel Bir Not</h2>
@@ -224,70 +202,74 @@
 
     <!-- CTA -->
     <div class="article-cta">
-      <h3>Bu konuda destek almak ister misin?</h3>
+      <h3 data-i18n="post.cta_title">Bu konuda destek almak ister misin?</h3>
       <p>Kaygını birlikte anlamlandıralım. İlk seans için randevu almak için buradayım.</p>
-      <a href="../randevu.html" class="btn btn-primary">Randevu Al</a>
+      <a href="../randevu.html" class="btn btn-primary has-arrow" data-i18n="nav.cta">Randevu Talep Et</a>
     </div>
 
   </article>
 
   <!-- RELATED POSTS -->
-  <section class="related-posts">
+  <section class="related" aria-labelledby="related-title">
     <div class="container">
-      <div style="text-align:center; margin-bottom: 36px;">
-        <h2 style="font-size: 1.6rem;">İlgili Yazılar</h2>
-      </div>
-      <div class="related-grid">
-        <div class="related-card">
-          <span class="cat">Annelik</span>
-          <h4>Doğum Sonrası Depresyon: "Neden Mutlu Değilim?" Diye Sormayı Bırak</h4>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 14px;">Baby blues ile postpartum depresyon arasındaki fark ve ne zaman yardım almalısın.</p>
-          <a href="dogum-sonrasi-depresyon.html">Oku &rarr;</a>
-        </div>
-        <div class="related-card">
-          <span class="cat">Öz Şefkat</span>
-          <h4>Kendine İyi Bakmak Bencillik Değil: Öz Şefkatin Bilimi</h4>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 14px;">Öz şefkat nedir ve günlük hayatında nasıl pratiğe dökebilirsin?</p>
-          <a href="oz-sefkat.html">Oku &rarr;</a>
-        </div>
+      <header class="section-head is-center">
+        <h2 id="related-title" data-i18n="post.related">İlgili Yazılar</h2>
+      </header>
+      <div class="post-grid">
+        <article class="post-card reveal">
+          <div class="post-card-media">
+            <img src="../images/blog-oz-sefkat.webp" width="1100" height="334" alt="Açık bir defter, kalem ve bir fincan kahve" loading="lazy" decoding="async" />
+          </div>
+          <div class="post-card-body">
+            <h3><a href="oz-sefkat.html">Kendine İyi Bakmak Bencillik Değil: Öz Şefkatin Bilimi</a></h3>
+            <p>Öz şefkat nedir, neden kadınlar kendine bu kadar sert davranır ve günlük hayatta nasıl uygulanır?</p>
+            <span class="more has-arrow" aria-hidden="true" data-i18n="post.more">Devamını oku</span>
+          </div>
+        </article>
+        <article class="post-card reveal">
+          <div class="post-card-media">
+            <img src="../images/blog-dogum-sonrasi.webp" width="1076" height="334" alt="Pembe çiçekler ve arkasında tarihi bir şehir manzarası" loading="lazy" decoding="async" />
+          </div>
+          <div class="post-card-body">
+            <h3><a href="dogum-sonrasi-depresyon.html">Doğum Sonrası Depresyon: "Neden Mutlu Değilim?" Diye Sormayı Bırak</a></h3>
+            <p>Bebeğini kollarına aldığın an mutlulukla dolup taşman gerektiğini söylüyorlar. Peki ya hissettiğin boşluk veya korku ise?</p>
+            <span class="more has-arrow" aria-hidden="true" data-i18n="post.more">Devamını oku</span>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <div class="name">İlknur Yılmazgil</div>
-          <div class="title">Psikolog • Adana</div>
-          <p>Kadınların ruhsal sağlığı ve refahı için güvenli, destekleyici bir alan.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Sayfalar</h4>
+        <a href="../index.html" class="brand" aria-label="İlknur Yılmazgil, Psikolog: Ana Sayfa">
+          <span class="brand-name">İlknur Yılmazgil</span>
+          <span class="brand-role" data-i18n="brand.role">Psikolog</span>
+        </a>
+        <nav class="footer-nav" aria-label="Alt menü" data-i18n-aria="footer.nav">
           <ul>
-            <li><a href="../index.html">Ana Sayfa</a></li>
-            <li><a href="../hakkimda.html">Hakkımda</a></li>
-            <li><a href="../hizmetler.html">Hizmetler</a></li>
-            <li><a href="../blog.html">Blog</a></li>
-            <li><a href="../randevu.html">Randevu Al</a></li>
-            <li><a href="../iletisim.html">İletişim</a></li>
+          <li><a href="../index.html" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="../hakkimda.html" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="../hizmetler.html" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="../blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="../sss.html" data-i18n="nav.faq">Sık Sorulan Sorular</a></li>
+          <li><a href="../iletisim.html" data-i18n="nav.contact">İletişim</a></li>
           </ul>
-        </div>
-        <div class="footer-col">
-          <h4>İletişim</h4>
-          <ul>
-            <li><a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a></li>
-            <li><a href="#">Adana, Türkiye</a></li>
-          </ul>
+        </nav>
+        <div class="footer-actions">
+          <a href="https://www.instagram.com/psikologilknuryilmazgil/" class="social" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01" stroke-width="2.2"/></svg></a>
+          <a href="https://www.linkedin.com/in/ilknuryilmazgil/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" stroke="none"/><path d="M8 10.6v6M8 7.6v.01M11.6 16.6v-6M11.6 13.2c0-1.6 1-2.7 2.4-2.7s2.2 1 2.2 2.6v3.5" stroke="#FAF6F2" stroke-width="1.7"/></svg></a>
+          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social" aria-label="E-posta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg></a>
+          <a href="#top" class="to-top" aria-label="Sayfanın başına dön" data-i18n-aria="footer.top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>&copy; 2025 Psikolog İlknur Yılmazgil. Tüm hakları saklıdır.</span>
-        <div class="social-links">
-          <a href="#" class="social-link" aria-label="Instagram">📸</a>
-          <a href="mailto:psk.ilknuryilmazgil@gmail.com" class="social-link" aria-label="Email">✉️</a>
-        </div>
+      <div class="footer-meta">
+        <span data-i18n="footer.copy">© 2026 Psikolog İlknur Yılmazgil · Adana, Türkiye</span>
+        <a href="mailto:psk.ilknuryilmazgil@gmail.com">psk.ilknuryilmazgil@gmail.com</a>
       </div>
     </div>
   </footer>
