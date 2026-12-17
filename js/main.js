@@ -18,7 +18,20 @@ const translations = {
     footer: {
       copy: "© 2026 Psychologist İlknur Yılmazgil · Adana, Türkiye",
       top: "Back to top",
-      nav: "Footer menu"
+      nav: "Footer menu",
+      legal: "Legal",
+      privacy: "Privacy Policy",
+      cookies: "Cookie Policy",
+      disclaimer: "Disclaimer",
+      cookie_settings: "Cookie Preferences"
+    },
+    consent: {
+      aria: "Cookie preferences",
+      title: "Your cookie preferences",
+      text: "This site uses Google cookies to show ads. If you accept, Google may show ads based on your interests; if you decline, no ads or ad cookies are loaded. You can change your choice at any time from “Cookie Preferences” at the bottom of the page.",
+      policy: "Cookie Policy",
+      accept: "Accept",
+      reject: "Decline"
     },
     cta: {
       title: "Take a step<br>for yourself today.",
@@ -39,7 +52,8 @@ const translations = {
         script: "Feeling better is possible.",
         title: "I'm here<br>for a life closer<br>to yourself.",
         lead: "Anxiety, stress, relationship struggles, self-esteem, life transitions and more: I'm here to walk alongside you. I offer a science-based, compassionate psychological support process tailored to you.",
-        services: "Explore My Services"
+        services: "Explore My Services",
+        blog: "Read the Blog"
       },
       focus: {
         f1: "Anxiety & Stress",
@@ -127,7 +141,7 @@ const translations = {
     blog: {
       eyebrow: "Blog",
       title: "Writing on psychology and everyday life",
-      lead: "Articles on mental health, motherhood and personal growth.",
+      lead: "Clear, science-based articles on mental health, motherhood, relationships and personal growth.",
       filters: "Categories",
       f_all: "All",
       f_support: "Psychological Support",
@@ -150,7 +164,19 @@ const translations = {
       back: "All articles",
       related: "Related articles",
       cta_title: "Would you like support with this?",
-      more: "Read more"
+      more: "Read more",
+      share: "Share this article",
+      share_wa: "Share on WhatsApp",
+      share_x: "Share on X",
+      share_fb: "Share on Facebook",
+      share_in: "Share on LinkedIn",
+      copy: "Copy link",
+      copied: "Link copied.",
+      author_aria: "About the author",
+      author_label: "Written by",
+      author_bio: "She works on women's mental health, motherhood, anxiety and relationships, drawing on Cognitive Behavioural Therapy, Schema Therapy and Acceptance and Commitment Therapy. She sees clients in Adana and online.",
+      note: "This article is for general information only and does not replace an individual assessment, diagnosis or treatment by a mental health professional. If you are thinking about harming yourself or someone else, or are in an emergency, call <strong>112</strong>.",
+      note_link: "Disclaimer"
     },
     contact: {
       script: "You can write to me.",
@@ -193,6 +219,14 @@ const translations = {
 };
 
 const EMAIL = "psk.ilknuryilmazgil@gmail.com";
+const ADSENSE_CLIENT = "ca-pub-4423286977241665";
+const CONSENT_KEY = "cookieConsent";
+/* Site root, worked out from this script's own URL (js/main.js), so links
+   built here work from blog/ pages too. */
+const SITE_ROOT = (() => {
+  const script = document.currentScript;
+  return script && script.src ? new URL("../", script.src).href : "";
+})();
 
 /* ===== LANGUAGE MANAGEMENT ===== */
 const I18N_ATTRS = {
@@ -380,6 +414,90 @@ function initBlogFilters() {
   });
 }
 
+/* ===== COOKIE CONSENT & ADS =====
+   Google AdSense loads only on pages marked <body data-ads>, and only after
+   the visitor accepts cookies. Declining loads no ad script and no ad
+   cookies. The choice is kept in localStorage and can be changed from the
+   "Çerez Tercihleri" link in the footer ([data-cookie-settings]). */
+function readConsent() {
+  try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+}
+
+function saveConsent(value) {
+  try { localStorage.setItem(CONSENT_KEY, value); } catch (e) { /* private mode */ }
+}
+
+function loadAds() {
+  if (!document.body.hasAttribute("data-ads") || document.getElementById("adsense-js")) return;
+  const script = document.createElement("script");
+  script.id = "adsense-js";
+  script.async = true;
+  script.crossOrigin = "anonymous";
+  script.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + ADSENSE_CLIENT;
+  document.head.appendChild(script);
+}
+
+function buildConsentBanner() {
+  const banner = document.createElement("section");
+  banner.className = "consent";
+  banner.hidden = true;
+  banner.setAttribute("aria-label", "Çerez tercihleri");
+  banner.dataset.i18nAria = "consent.aria";
+  banner.innerHTML =
+    '<div class="consent-copy">' +
+      '<p class="consent-title" data-i18n="consent.title">Çerez tercihleriniz</p>' +
+      '<p class="consent-text"><span data-i18n="consent.text">Bu sitede reklam göstermek için Google çerezleri kullanılır. Kabul ederseniz Google, ilgi alanlarınıza göre reklam gösterebilir; reddederseniz reklam ve reklam çerezleri yüklenmez. Tercihinizi sayfanın altındaki “Çerez Tercihleri” bağlantısından istediğiniz zaman değiştirebilirsiniz.</span> ' +
+      '<a href="' + SITE_ROOT + 'cerez-politikasi.html" data-i18n="consent.policy">Çerez Politikası</a></p>' +
+    '</div>' +
+    '<div class="consent-actions">' +
+      '<button type="button" class="btn btn-outline btn-sm" data-consent="denied" data-i18n="consent.reject">Reddet</button>' +
+      '<button type="button" class="btn btn-primary btn-sm" data-consent="granted" data-i18n="consent.accept">Kabul Et</button>' +
+    '</div>';
+  document.body.appendChild(banner);
+
+  banner.addEventListener("click", e => {
+    const btn = e.target.closest("[data-consent]");
+    if (!btn) return;
+    const previous = readConsent();
+    const choice = btn.dataset.consent;
+    saveConsent(choice);
+    banner.hidden = true;
+    if (choice === "granted") loadAds();
+    // Ads already on the page cannot be unloaded: reload without them.
+    else if (previous === "granted" && document.getElementById("adsense-js")) window.location.reload();
+  });
+  return banner;
+}
+
+function initConsent() {
+  const banner = buildConsentBanner();
+  const consent = readConsent();
+  if (consent === "granted") loadAds();
+  else if (consent !== "denied") banner.hidden = false;
+
+  document.querySelectorAll("[data-cookie-settings]").forEach(link => {
+    link.addEventListener("click", () => {
+      banner.hidden = false;
+      const first = banner.querySelector("[data-consent]");
+      if (first) first.focus();
+    });
+  });
+}
+
+/* ===== SHARE: COPY LINK ===== */
+function initShare() {
+  document.querySelectorAll("[data-copy-link]").forEach(btn => {
+    const note = btn.closest(".article-share") && btn.closest(".article-share").querySelector(".share-note");
+    btn.addEventListener("click", () => {
+      const url = btn.dataset.copyLink || window.location.href;
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(url).then(() => {
+        showNote(note, t("post.copied", "Bağlantı kopyalandı."));
+      }, () => { /* clipboard blocked: nothing to do */ });
+    });
+  });
+}
+
 /* ===== INIT ===== */
 document.addEventListener("DOMContentLoaded", () => {
   initHeader();
@@ -388,6 +506,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactForm();
   initNewsletter();
   initBlogFilters();
+  initConsent();
+  initShare();
 
   document.querySelectorAll(".lang-toggle button").forEach(btn => {
     btn.addEventListener("click", () => setLang(btn.dataset.lang));

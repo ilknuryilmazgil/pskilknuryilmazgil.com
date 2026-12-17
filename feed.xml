@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>İlknur Yılmazgil · Psikoloji Blogu</title>
+    <link>https://pskilknuryilmazgil.com/blog.html</link>
+    <atom:link href="https://pskilknuryilmazgil.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Ruh sağlığı, annelik, ilişkiler ve kişisel gelişim üzerine yazılar.</description>
+    <language>tr</language>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Sınır Koymak: Hayır Diyebilmenin Gücü</title>
+      <link>https://pskilknuryilmazgil.com/blog/sinir-koymak.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/sinir-koymak.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Kişisel Gelişim</category>
+      <description>Sınırlar neden sevgisizlik değil de saygının bir ifadesidir? Hayır demekte neden zorlandığımızı ve sınırlarınızı nasıl koyabileceğinizi konuşalım.</description>
+    </item>
+    <item>
+      <title>Sağlıklı Bir İlişkide Olması Gerekenler: Güven, İletişim ve Saygı</title>
+      <link>https://pskilknuryilmazgil.com/blog/saglikli-iliski.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/saglikli-iliski.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>İlişkiler</category>
+      <description>Sağlıklı bir ilişki kusursuz bir ilişki değildir. Güvenin, iletişimin ve saygının gündelik hayatta nasıl göründüğüne birlikte bakalım.</description>
+    </item>
+    <item>
+      <title>Mükemmel Anne Olmak Zorunda Değilsiniz: “Yeterince İyi Anne” Kavramı</title>
+      <link>https://pskilknuryilmazgil.com/blog/mukemmel-anne.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/mukemmel-anne.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Annelik</category>
+      <description>“Yeterince iyi anne” kavramı, annelikte mükemmeliyetçiliğin bedeli ve suçlulukla baş etmenin yolları üzerine.</description>
+    </item>
+    <item>
+      <title>Psikoloğa Gitmek İçin Bir Sorunun Büyümesini Beklemek Gerekir mi?</title>
+      <link>https://pskilknuryilmazgil.com/blog/psikologa-ne-zaman-gidilmeli.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/psikologa-ne-zaman-gidilmeli.html</guid>
+      <pubDate>Thu, 15 Oct 2026 09:00:00 +0000</pubDate>
+      <category>Psikolojik Destek</category>
+      <description>Psikoloğa gitmek için mutlaka bir sorunun dayanılmaz hâle gelmesini beklemek gerekmez. Kendinizi anlamak istemeniz de yeterli bir neden olabilir.</description>
+    </item>
+    <item>
+      <title>Doğum Sonrası Depresyon: "Neden Mutlu Değilim?" Diye Sormayı Bırak</title>
+      <link>https://pskilknuryilmazgil.com/blog/dogum-sonrasi-depresyon.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/dogum-sonrasi-depresyon.html</guid>
+      <pubDate>Mon, 10 Mar 2025 09:00:00 +0000</pubDate>
+      <category>Annelik</category>
+      <description>Bebeğini kollarına aldığın an mutlulukla dolup taşman gerektiğini söylüyorlar. Peki ya hissettiğin boşluk veya korku ise?</description>
+    </item>
+    <item>
+      <title>Kaygı Bir Düşman Değil: Onu Anlamanın 5 Yolu</title>
+      <link>https://pskilknuryilmazgil.com/blog/kaygiyla-bas-etme.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/kaygiyla-bas-etme.html</guid>
+      <pubDate>Tue, 18 Feb 2025 09:00:00 +0000</pubDate>
+      <category>Kaygı</category>
+      <description>Kaygının amacını, fiziksel belirtilerini ve kanıta dayalı 5 baş etme yöntemini birlikte keşfedelim.</description>
+    </item>
+    <item>
+      <title>Kendine İyi Bakmak Bencillik Değil: Öz Şefkatin Bilimi</title>
+      <link>https://pskilknuryilmazgil.com/blog/oz-sefkat.html</link>
+      <guid isPermaLink="true">https://pskilknuryilmazgil.com/blog/oz-sefkat.html</guid>
+      <pubDate>Wed, 22 Jan 2025 09:00:00 +0000</pubDate>
+      <category>Öz Şefkat</category>
+      <description>Öz şefkat nedir, neden kadınlar kendine bu kadar sert davranır ve günlük hayatta nasıl uygulanır?</description>
+    </item>
+  </channel>
+</rss>
