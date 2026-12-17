@@ -13,7 +13,9 @@ const translations = {
       faq: "FAQ",
       contact: "Contact",
       cta: "Request an Appointment",
-      menu: "Open menu"
+      menu: "Open menu",
+      abroad_short: "Abroad",
+      abroad: "Online Therapy Abroad"
     },
     footer: {
       copy: "© 2026 Psychologist İlknur Yılmazgil · Adana, Türkiye",
@@ -51,7 +53,7 @@ const translations = {
       hero: {
         script: "Feeling better is possible.",
         title: "I'm here<br>for a life closer<br>to yourself.",
-        lead: "Anxiety, stress, relationship struggles, self-esteem, life transitions and more: I'm here to walk alongside you. I offer a science-based, compassionate psychological support process tailored to you.",
+        lead: "Whether you live in Türkiye or anywhere else in the world, I'm here to walk alongside you through anxiety, stress, relationship struggles, self-esteem, life abroad and life transitions. I offer a science-based, compassionate psychological support process tailored to you.",
         services: "Explore My Services",
         blog: "Read the Blog"
       },
@@ -73,7 +75,17 @@ const translations = {
         v1: "Scientific, up-to-date approaches",
         v2: "A safe, non-judgmental space",
         v3: "A personal, holistic process",
-        v4: "Online and in-person sessions"
+        v4: "Online from anywhere, in person in Adana"
+      },
+      abroad: {
+        eyebrow: "For those living abroad",
+        title: "Even far from home,<br>a space to talk in your own language.",
+        text: "From Germany to Canada, wherever you live: I offer online sessions in Turkish for loneliness, culture shock, motherhood far from family or the challenges of studying abroad.",
+        btn: "Online Therapy in Turkish",
+        v1: "Sessions in Turkish, your mother tongue",
+        v2: "Times shown in your own time zone",
+        v3: "Free 30-minute introductory call",
+        v4: "On a secure video platform"
       },
       blog: {
         title: "Writing on psychology and everyday life",
@@ -119,11 +131,11 @@ const translations = {
     booking: {
       script: "I'm here for the first step.",
       title: "Plan Your Session",
-      lead: "Choose a suitable time from the online calendar. The first conversation for your questions is completely free.",
+      lead: "Choose a suitable time from the online calendar; times are shown in your own time zone. The first conversation for your questions is completely free.",
       i1_title: "Session Length",
       i1_text: "Individual sessions last 50 minutes. The first introductory call is 30 minutes and free of charge.",
       i2_title: "Online Session",
-      i2_text: "The meeting link for the secure video platform is sent by email.",
+      i2_text: "The meeting link for the secure video platform is sent by email. You can join from abroad too; sessions are held in Turkish.",
       i3_title: "In Person",
       i3_text: "The clinic address in Adana is shared after your appointment is confirmed.",
       i4_title: "Cancellation Policy",
@@ -141,9 +153,10 @@ const translations = {
     blog: {
       eyebrow: "Blog",
       title: "Writing on psychology and everyday life",
-      lead: "Clear, science-based articles on mental health, motherhood, relationships and personal growth.",
+      lead: "Clear, science-based articles on life abroad, mental health, motherhood, relationships and personal growth.",
       filters: "Categories",
       f_all: "All",
+      f_abroad: "Life Abroad",
       f_support: "Psychological Support",
       f_motherhood: "Motherhood",
       f_anxiety: "Anxiety",
@@ -174,9 +187,33 @@ const translations = {
       copied: "Link copied.",
       author_aria: "About the author",
       author_label: "Written by",
-      author_bio: "She works on women's mental health, motherhood, anxiety and relationships, drawing on Cognitive Behavioural Therapy, Schema Therapy and Acceptance and Commitment Therapy. She sees clients in Adana and online.",
-      note: "This article is for general information only and does not replace an individual assessment, diagnosis or treatment by a mental health professional. If you are thinking about harming yourself or someone else, or are in an emergency, call <strong>112</strong>.",
-      note_link: "Disclaimer"
+      author_bio: "She works on women's mental health, motherhood, anxiety and relationships, drawing on Cognitive Behavioural Therapy, Schema Therapy and Acceptance and Commitment Therapy. She sees clients in person in Adana and online, both in Türkiye and abroad.",
+      note: "This article is for general information only and does not replace an individual assessment, diagnosis or treatment by a mental health professional. If you are thinking about harming yourself or someone else, or are in an emergency, call <strong>112</strong> or your local emergency number.",
+      note_link: "Disclaimer",
+      cta_abroad: "Online Therapy in Turkish"
+    },
+    abroad: {
+      script: "Wherever you are.",
+      title: "Online psychological support in Turkish for those living abroad",
+      lead: "From Germany to the Netherlands, from the UK to Canada: wherever you live, I offer a safe, non-judgmental space where you can talk about your feelings in your mother tongue.",
+      how_btn: "How Do Sessions Work?",
+      who_eyebrow: "Who is it for?",
+      who_title: "A space for the challenges of life abroad",
+      why_eyebrow: "Why your mother tongue?",
+      why_title: "Feelings are easier to put into words in your mother tongue",
+      topics: "Topics we can work on together",
+      how_eyebrow: "Process",
+      how_title: "How do sessions work?",
+      s1_title: "Choose a time",
+      s1_text: "The booking calendar shows times in the time zone of the country you're in.",
+      s2_title: "Free introductory call",
+      s2_text: "In the first 30-minute call we look at your needs and expectations together.",
+      s3_title: "Online sessions",
+      s3_text: "50-minute sessions take place on a secure video platform; the link is sent by email.",
+      faq_eyebrow: "Common questions",
+      faq_title: "Questions on your mind",
+      cta_title: "Being far away<br>doesn't mean being alone.",
+      cta_text: "As a first step, you can request a free 30-minute introductory call."
     },
     contact: {
       script: "You can write to me.",
